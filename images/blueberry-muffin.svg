@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="t d">
+<title id="t">Blueberry Muffin</title><desc id="d">Decorative illustrated cafe food artwork for Blueberry Muffin.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8c6a2"/><stop offset="1" stop-color="#fffaf4"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<rect width="640" height="440" rx="30" fill="url(#bg)"/><circle cx="520" cy="70" r="95" fill="#ffffff" opacity=".32"/><circle cx="100" cy="360" r="110" fill="#ffffff" opacity=".25"/>
+<ellipse cx="320" cy="360" rx="185" ry="24" fill="#6c4b3b" opacity=".15" filter="url(#s)"/>
+<path d="M220 190 Q320 115 420 190 L395 330 Q320 360 245 330Z" fill="#b97843"/><path d="M220 190 Q245 125 320 150 Q385 120 420 190 Q360 230 320 205 Q260 230 220 190" fill="#d99a5c"/><g fill="#526c9a"><circle cx="270" cy="184" r="10"/><circle cx="325" cy="166" r="9"/><circle cx="370" cy="188" r="10"/><circle cx="300" cy="220" r="8"/></g><path d="M250 240 L390 240 M260 275 L380 275" stroke="#e9b777" stroke-width="8" opacity=".5"/>
+<text x="320" y="410" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" letter-spacing="3" fill="#6d5143" opacity=".8">CRUMB &amp; CUP</text></svg>
